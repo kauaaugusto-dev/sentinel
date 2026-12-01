@@ -7,6 +7,8 @@ dist/
 !.env.example
 
 *.local
+supabase/.branches/
+supabase/.temp/
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
